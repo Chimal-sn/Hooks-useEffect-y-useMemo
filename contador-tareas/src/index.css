@@ -26,5 +26,47 @@ body {
     display: flex;
     flex-direction: column;
     gap: 20px;
+
+    input {
+      border: none;
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    button {
+      border: none;
+      border-radius: 10px;
+      padding: 10px;
+      background-color: #4a90e2;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: #2e7be5;
+      }
+    }
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    li {
+      list-style: none;
+      border-bottom: 1px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+    font-weight: 500;
   }
 }
